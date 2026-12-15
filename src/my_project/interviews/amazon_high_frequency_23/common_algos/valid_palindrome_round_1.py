@@ -8,7 +8,6 @@ class Solution:
         # To lowercase
         s = s.lower()
 
-        
         # Remove non-alphanumeric characters
         s = re.sub(pattern=r'[^a-zA-Z0-9]', repl='', string=s)
 
@@ -21,5 +20,4 @@ class Solution:
                 return False 
 
         return True 
-
 
