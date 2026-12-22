@@ -5,7 +5,6 @@ import re
 class Solution:
     def isPalindrome(self, s: str) -> bool:
 
-
         # To lowercase
         s = s.lower()
 
@@ -20,4 +19,5 @@ class Solution:
             if s[i] != s[len_s - 1 - i]:
                 return False 
 
-        return True 
+        return True
+
