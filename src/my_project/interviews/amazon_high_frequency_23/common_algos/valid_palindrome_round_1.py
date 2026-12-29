@@ -5,10 +5,11 @@ import re
 class Solution:
     def isPalindrome(self, s: str) -> bool:
 
+
         # To lowercase
         s = s.lower()
 
-        # Remove non-alphanumeric characters
+        # Remove non-alphanumeric
         s = re.sub(pattern=r'[^a-zA-Z0-9]', repl='', string=s)
 
         # Determine if s is palindrome or not
@@ -20,3 +21,4 @@ class Solution:
                 return False 
 
         return True
+
